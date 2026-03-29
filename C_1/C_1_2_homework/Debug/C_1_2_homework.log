@@ -1,0 +1,19 @@
+﻿  201.c
+  202.c
+  203.c
+D:\科林c语言课程\科林C语言\C_1\C_1_2_homework\203.c(9,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\科林c语言课程\科林C语言\C_1\C_1_2_homework\203.c(8,19): warning C4101: “day”: 未引用的局部变量
+  204.c
+  205.c
+D:\科林c语言课程\科林C语言\C_1\C_1_2_homework\205.c(11,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  206.c
+  207.c
+D:\科林c语言课程\科林C语言\C_1\C_1_2_homework\207.c(8,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  208.c
+  209.c
+  210.c
+  211.c
+  正在生成代码...
+D:\科林c语言课程\科林C语言\C_1\C_1_2_homework\210.c(26,1): warning C4715: “main210”: 不是所有的控件路径都返回值
+MSVCRTD.lib(exe_main.obj) : error LNK2019: 无法解析的外部符号 _main，函数 "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ) 中引用了该符号
+D:\科林c语言课程\科林C语言\Debug\C_1_2_homework.exe : fatal error LNK1120: 1 个无法解析的外部命令

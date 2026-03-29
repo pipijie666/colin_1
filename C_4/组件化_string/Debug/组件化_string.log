@@ -1,0 +1,8 @@
+﻿  string_pro.cpp
+  TestString_pro.cpp
+D:\科林c语言课程\科林C语言\C_4\组件化_string\string_pro.cpp(96,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\科林c语言课程\科林C语言\C_4\组件化_string\string_pro.cpp(112,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\科林c语言课程\科林C语言\C_4\组件化_string\string_pro.cpp(114,2): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\科林c语言课程\科林C语言\C_4\组件化_string\string_pro.cpp(115,2): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  正在生成代码...
+  组件化_string.vcxproj -> D:\科林c语言课程\科林C语言\Debug\组件化_string.exe

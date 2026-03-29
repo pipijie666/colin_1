@@ -1,0 +1,10 @@
+﻿  01函数递归调用原理.c
+  11.c
+  12.c
+  13.c
+  14.c
+  15.c
+  正在生成代码...
+D:\科林c语言课程\科林C语言\C_3\C_3_3\14.c(22,1): warning C4717: “fun14”: 如递归所有控件路径，函数将导致运行时堆栈溢出
+MSVCRTD.lib(exe_main.obj) : error LNK2019: 无法解析的外部符号 _main，函数 "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ) 中引用了该符号
+D:\科林c语言课程\科林C语言\Debug\C_3_3.exe : fatal error LNK1120: 1 个无法解析的外部命令

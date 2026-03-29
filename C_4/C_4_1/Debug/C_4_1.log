@@ -1,0 +1,25 @@
+﻿  01_字符_字符数组_字符串.c
+  02_字符串存储原理.c
+  03_字符串得到长度.c
+  04_字符串的复制.c
+D:\科林c语言课程\科林C语言\C_4\C_4_1\02_字符串存储原理.c(17,10): warning C4477: “printf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“int”
+D:\科林c语言课程\科林C语言\C_4\C_4_1\04_字符串的复制.c(10,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\科林c语言课程\科林C语言\C_4\C_4_1\04_字符串的复制.c(12,15): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\科林c语言课程\科林C语言\C_4\C_4_1\04_字符串的复制.c(18,5): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  05_字符串的拼接.c
+  06_字符串的比较.c
+D:\科林c语言课程\科林C语言\C_4\C_4_1\05_字符串的拼接.c(11,16): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\科林c语言课程\科林C语言\C_4\C_4_1\05_字符串的拼接.c(12,15): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\科林c语言课程\科林C语言\C_4\C_4_1\05_字符串的拼接.c(29,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\科林c语言课程\科林C语言\C_4\C_4_1\06_字符串的比较.c(13,18): warning C4996: 'stricmp': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _stricmp. See online help for details.
+  07_字符串的匹配.c
+D:\科林c语言课程\科林C语言\C_4\C_4_1\07_字符串的匹配.c(35,5): warning C4090: “return”: 不同的“const”限定符
+  08_字符串类型转换.c
+D:\科林c语言课程\科林C语言\C_4\C_4_1\08_字符串类型转换.c(10,33): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  09_字符串键盘输入.c
+  login.c
+D:\科林c语言课程\科林C语言\C_4\C_4_1\login.c(60,17): warning C4018: “<”: 有符号/无符号不匹配
+D:\科林c语言课程\科林C语言\C_4\C_4_1\login.c(38,9): warning C4996: 'getch': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _getch. See online help for details.
+  正在生成代码...
+login.obj : error LNK2005: _main 已经在 09_字符串键盘输入.obj 中定义
+D:\科林c语言课程\科林C语言\Debug\C_4_1.exe : fatal error LNK1169: 找到一个或多个多重定义的符号

@@ -1,0 +1,15 @@
+﻿  01整型相关.c
+  02浮点型相关.c
+  03字符型相关.c
+  04类型转换.c
+D:\科林c语言课程\科林C语言\C_1\C_1_4\04类型转换.c(9,10): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  11算术运算符.c
+  12赋值类运算.c
+  13关系运算.c
+  14逻辑运算.c
+  15三目运算.c
+  16位运算.c
+  17其它运算符.c
+  正在生成代码...
+MSVCRTD.lib(exe_main.obj) : error LNK2019: 无法解析的外部符号 _main，函数 "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ) 中引用了该符号
+D:\科林c语言课程\科林C语言\Debug\C_1_4.exe : fatal error LNK1120: 1 个无法解析的外部命令

@@ -1,0 +1,7 @@
+﻿  apple.cpp
+  game.cpp
+  snake.cpp
+D:\科林c语言课程\科林C语言\C_2\C_2\SnakeArrayVesion\snake.cpp(37,9): error C2065: “appleHang”: 未声明的标识符
+D:\科林c语言课程\科林C语言\C_2\C_2\SnakeArrayVesion\snake.cpp(38,5): error C2065: “appleLie”: 未声明的标识符
+  SnakeGame.cpp
+  正在生成代码...
