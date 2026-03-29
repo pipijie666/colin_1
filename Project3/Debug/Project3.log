@@ -1,0 +1,6 @@
+﻿  FileName.c
+D:\科林c语言课程\科林C语言\Project3\FileName.c(13,7): error C2372: “p”: 重定义；不同的间接寻址类型
+      D:\科林c语言课程\科林C语言\Project3\FileName.c(7,7):
+      参见“p”的声明
+  
+D:\科林c语言课程\科林C语言\Project3\FileName.c(15,7): error C2040: “p”:“int (*)[10]”与“int *”的间接寻址级别不同

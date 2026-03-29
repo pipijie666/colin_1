@@ -1,0 +1,10 @@
+﻿D:\develop\vs2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(534,5): warning MSB8028: 中间目录(Debug\)包含从另一个项目(C语言作业.vcxproj)共享的文件。   这会导致错误的清除和重新生成行为。
+  作业1.c
+  作业2.c
+  作业3.c
+  作业4.c
+  作业5.c
+  作业6.c
+  正在生成代码...
+MSVCRTD.lib(exe_main.obj) : error LNK2019: 无法解析的外部符号 _main，函数 "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ) 中引用了该符号
+D:\科林c语言课程\科林C语言\Debug\C语言1.1作业.exe : fatal error LNK1120: 1 个无法解析的外部命令

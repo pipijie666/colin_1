@@ -1,0 +1,5 @@
+﻿  FileName.c
+D:\科林c语言课程\科林C语言\Project4\FileName.c(6,8): warning C4101: “as”: 未引用的局部变量
+D:\科林c语言课程\科林C语言\Project4\FileName.c(7,6): warning C4101: “ai”: 未引用的局部变量
+D:\科林c语言课程\科林C语言\Project4\FileName.c(5,7): warning C4101: “ac”: 未引用的局部变量
+  Project4.vcxproj -> D:\科林c语言课程\科林C语言\Debug\Project4.exe
